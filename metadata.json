@@ -1,0 +1,6 @@
+{
+  "name": "Freshly Baked by Trisha",
+  "description": "Premium home bakery website specializing in custom celebration cakes, cupcakes, and handcrafted desserts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
